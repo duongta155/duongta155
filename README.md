@@ -7,7 +7,7 @@ Ph.D. in Computer Science from the **University of Maryland, Baltimore County (U
 ### 🔬 Research interests
 - **3D CT report generation and medical imaging AI** (main focus)
 - Vision-language models and deep ensembles for radiology
-- Also: Vietnamese handwriting recognition, LLM mathematical reasoning, ICU outcome prediction
+- Also: Vietnamese handwriting recognition, LLM mathematical reasoning
 
 ### 📄 Selected work
 - **Ph.D. dissertation**: [A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning](https://duongta155.github.io/papers/dissertation.html) (UMBC, 2026)
