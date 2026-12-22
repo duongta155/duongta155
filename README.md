@@ -1,16 +1,16 @@
 # Hi, I'm Tung Duong Ta 👋
 
-Ph.D. Candidate in Computer Science at the **University of Maryland, Baltimore County (UMBC)**, advised by Dr. Tim Oates in the CoRaL Lab. Graduating December 2026.
+Ph.D. in Computer Science from the **University of Maryland, Baltimore County (UMBC)** (conferred December 2026), advised by Dr. Tim Oates in the CoRaL Lab.
 
-I build AI systems that read what is hard to read: handwritten Vietnamese, 3D CT scans, and multi-step math problems.
+**Main focus: medical imaging AI for 3D computed tomography (CT).** I build models that read whole CT volumes and write accurate radiology reports, using vision-language models and deep-ensemble fusion.
 
 ### 🔬 Research interests
-- Vision-language models and deep ensembles
-- Medical AI: 3D CT report generation, ICU outcome prediction
-- Low-resource Vietnamese handwriting recognition
-- LLM mathematical reasoning and prompting
+- **3D CT report generation and medical imaging AI** (main focus)
+- Vision-language models and deep ensembles for radiology
+- Also: Vietnamese handwriting recognition, LLM mathematical reasoning, ICU outcome prediction
 
 ### 📄 Selected work
+- **Ph.D. dissertation**: [A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning](https://duongta155.github.io/papers/dissertation.html) (UMBC, 2026)
 - **MDEF**: Multi-Report Deep Ensemble Fusion for 3D CT Report Generation (first author, LLM4MDF Workshop at IEEE ICDM 2026)
 - **MDToC**: Metacognitive Dynamic Tree of Concepts for Boosting Mathematical Problem-Solving of LLMs (first author, ICT Research, 2026)
 
